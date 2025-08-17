@@ -1,0 +1,22 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FizzBuzzChallanges", "FizzBuzzChallanges\FizzBuzzChallanges.csproj", "{C00D0417-D295-42E6-9AAA-6FB8E6085E0A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FizzBuzzChallange.Tests", "FizzBuzzChallange.Tests\FizzBuzzChallange.Tests.csproj", "{D3C3BD54-A8C8-4B4C-984A-AF0CCDEBC108}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{C00D0417-D295-42E6-9AAA-6FB8E6085E0A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C00D0417-D295-42E6-9AAA-6FB8E6085E0A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C00D0417-D295-42E6-9AAA-6FB8E6085E0A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C00D0417-D295-42E6-9AAA-6FB8E6085E0A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D3C3BD54-A8C8-4B4C-984A-AF0CCDEBC108}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D3C3BD54-A8C8-4B4C-984A-AF0CCDEBC108}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D3C3BD54-A8C8-4B4C-984A-AF0CCDEBC108}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D3C3BD54-A8C8-4B4C-984A-AF0CCDEBC108}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

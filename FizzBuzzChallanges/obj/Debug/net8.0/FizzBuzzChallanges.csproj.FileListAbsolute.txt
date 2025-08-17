@@ -1,0 +1,14 @@
+C:\Users\eyodg\OneDrive\Рабочий стол\repos\FizzBuzzChallanges\FizzBuzzChallanges\bin\Debug\net8.0\FizzBuzzChallanges.exe
+C:\Users\eyodg\OneDrive\Рабочий стол\repos\FizzBuzzChallanges\FizzBuzzChallanges\bin\Debug\net8.0\FizzBuzzChallanges.deps.json
+C:\Users\eyodg\OneDrive\Рабочий стол\repos\FizzBuzzChallanges\FizzBuzzChallanges\bin\Debug\net8.0\FizzBuzzChallanges.runtimeconfig.json
+C:\Users\eyodg\OneDrive\Рабочий стол\repos\FizzBuzzChallanges\FizzBuzzChallanges\bin\Debug\net8.0\FizzBuzzChallanges.dll
+C:\Users\eyodg\OneDrive\Рабочий стол\repos\FizzBuzzChallanges\FizzBuzzChallanges\bin\Debug\net8.0\FizzBuzzChallanges.pdb
+C:\Users\eyodg\OneDrive\Рабочий стол\repos\FizzBuzzChallanges\FizzBuzzChallanges\obj\Debug\net8.0\FizzBuzzChallanges.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\eyodg\OneDrive\Рабочий стол\repos\FizzBuzzChallanges\FizzBuzzChallanges\obj\Debug\net8.0\FizzBuzzChallanges.AssemblyInfoInputs.cache
+C:\Users\eyodg\OneDrive\Рабочий стол\repos\FizzBuzzChallanges\FizzBuzzChallanges\obj\Debug\net8.0\FizzBuzzChallanges.AssemblyInfo.cs
+C:\Users\eyodg\OneDrive\Рабочий стол\repos\FizzBuzzChallanges\FizzBuzzChallanges\obj\Debug\net8.0\FizzBuzzChallanges.csproj.CoreCompileInputs.cache
+C:\Users\eyodg\OneDrive\Рабочий стол\repos\FizzBuzzChallanges\FizzBuzzChallanges\obj\Debug\net8.0\FizzBuzzChallanges.dll
+C:\Users\eyodg\OneDrive\Рабочий стол\repos\FizzBuzzChallanges\FizzBuzzChallanges\obj\Debug\net8.0\refint\FizzBuzzChallanges.dll
+C:\Users\eyodg\OneDrive\Рабочий стол\repos\FizzBuzzChallanges\FizzBuzzChallanges\obj\Debug\net8.0\FizzBuzzChallanges.pdb
+C:\Users\eyodg\OneDrive\Рабочий стол\repos\FizzBuzzChallanges\FizzBuzzChallanges\obj\Debug\net8.0\FizzBuzzChallanges.genruntimeconfig.cache
+C:\Users\eyodg\OneDrive\Рабочий стол\repos\FizzBuzzChallanges\FizzBuzzChallanges\obj\Debug\net8.0\ref\FizzBuzzChallanges.dll
